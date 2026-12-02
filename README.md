@@ -58,6 +58,8 @@ Keep `storage` when updating. For a full backup, stop SnugButler and copy the st
 
 SnugButler serves M3U playlists with XMLTV guide data and supports Xtream players. It can act as a TVHeadend-compatible backend (HTSP and HTTP), a Jellyfin-compatible TV backend, or a virtual HDHomeRun tuner for Plex Media Server.
 
+For playlist-based playback, use VLC with the M3U link, or use M3U and XMLTV in Sparkle TV or Kodi with IPTV Simple Client. Sparkle TV also supports Xtream.
+
 Tested setups include Kodi with the TVHeadend PVR add-on and Fluxceiver over HTSP, and Moonfin 3.1.1 on macOS through the Jellyfin-compatible interface.
 
 ## Commercial detection
