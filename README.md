@@ -1,6 +1,6 @@
 # SnugButler
 
-Put the channels you watch into one list, even if they come from different IPTV providers. Arrange your favourites once and use the same list in your browser and in compatible TV players. In the browser, you can see what’s on across your providers, watch live TV, and schedule one-off or recurring recordings.
+Put the channels you watch into one list, even if they come from different IPTV providers. The same channel appears once in your lineup, even if several providers carry it. Arrange your favourites once and use the same list in your browser and in compatible TV players. In the browser, you can see what’s on across your providers, watch live TV, and schedule one-off or recurring recordings.
 
 If two providers carry the same channel, choose which one SnugButler tries first. If that source is unavailable, SnugButler can try the other without moving the channel in your list. You can also use a second programme guide to fill gaps in the first.
 
