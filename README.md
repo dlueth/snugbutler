@@ -48,11 +48,17 @@ Open [http://localhost:49494](http://localhost:49494). From another device on yo
 
 1. Under **Configuration → IPTV**, add your TV source and enter its credentials if required. Supported sources include Zattoo (including 1&1 TV, WWZ Blizz TV, SAK TV, senseLAN NexTV and wambo TV), Teleboy, waipu.tv, blue TV, M3U and Xtream. Channel availability depends on your source and subscription.
 2. Under **Configuration → EPG**, add and enable a programme guide source. Confirm the channel matches under **Assignments**.
-3. Under **Configuration → Playlists**, create a playlist, add channels and enable at least one playlist user. To connect a TV client, enable its interface in the playlist settings. Available interfaces are M3U, Xtream, TVHeadend, Jellyfin and Plex.
+3. Under **Configuration → Playlists**, create a playlist, add channels and enable at least one playlist user. Enable the interfaces you want to use in the playlist settings.
 
 Keep the service on a trusted network. To protect the web interface from first startup, set both `SNUGBUTLER_USER` and `SNUGBUTLER_PASSWORD` in the process or container environment.
 
 Keep `storage` when updating. For a full backup, stop SnugButler and copy the storage directory and any separately configured recording directory.
+
+### Connect a TV player or media server
+
+SnugButler serves M3U playlists with XMLTV guide data and supports Xtream players. It can act as a TVHeadend-compatible backend (HTSP and HTTP), a Jellyfin-compatible TV backend, or a virtual HDHomeRun tuner for Plex Media Server.
+
+Tested setups include Kodi with the TVHeadend PVR add-on and Fluxceiver over HTSP, and Moonfin 3.1.1 on macOS through the Jellyfin-compatible interface.
 
 ## Commercial detection
 
