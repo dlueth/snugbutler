@@ -46,7 +46,7 @@ docker run -d --name snugbutler --restart unless-stopped --pull always \
 
 Open [http://localhost:49494](http://localhost:49494). From another device on your network, use the server's LAN address and port `49494`.
 
-1. Under **Configuration → IPTV**, add your TV source and enter its credentials if required. Supported sources include Zattoo, Teleboy, waipu.tv, blue TV, M3U and Xtream. Channel availability depends on your source and subscription.
+1. Under **Configuration → IPTV**, add your TV source and enter its credentials if required. Supported sources include Zattoo (including 1&1 TV, WWZ Blizz TV, SAK TV, senseLAN NexTV and wambo TV), Teleboy, waipu.tv, blue TV, M3U and Xtream. Channel availability depends on your source and subscription.
 2. Under **Configuration → EPG**, add and enable a programme guide source. Confirm the channel matches under **Assignments**.
 3. Under **Configuration → Playlists**, create a playlist, add channels and enable at least one playlist user. To connect a TV client, enable its interface in the playlist settings. Available interfaces are M3U, Xtream, TVHeadend, Jellyfin and Plex.
 
