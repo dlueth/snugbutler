@@ -60,7 +60,7 @@ SnugButler serves M3U playlists with XMLTV guide data and supports Xtream player
 
 For playlist-based playback, use VLC with the M3U link, or use M3U and XMLTV in Sparkle TV or Kodi with IPTV Simple Client. Sparkle TV also supports Xtream.
 
-Tested setups include Kodi with the TVHeadend PVR add-on and Fluxceiver over HTSP, and Moonfin 3.1.1 on macOS through the Jellyfin-compatible interface.
+Tested HTSP clients include Kodi with the TVHeadend PVR add-on, Fluxceiver and Sparkle TV. Moonfin 3.1.1 was tested on macOS through the Jellyfin-compatible interface.
 
 ## Commercial detection
 
