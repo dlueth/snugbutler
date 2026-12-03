@@ -143,3 +143,9 @@ Python virtual environment, point `SNUGBUTLER_AD_PYTHON` to its Python
 executable.
 
 </details>
+
+## Acknowledgements
+
+Thanks to easy4me for his work on [easyEPG](https://github.com/sunsettrack4/easyepg)
+and [Telerising](https://github.com/sunsettrack4/telerising-api), and for his
+ongoing help with SnugButler.
