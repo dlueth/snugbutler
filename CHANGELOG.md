@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## [0.5.10](https://github.com/dlueth/snugbutler/releases/tag/v0.5.10) - 2026-12-05
+
+### Fixed
+
+- Start native H.264 MPEG transport streams at immediate recovery points.
+  This avoids waiting for an IDR frame on streams with a suitable recovery point.
+
 ## [0.5.9](https://github.com/dlueth/snugbutler/releases/tag/v0.5.9) - 2026-12-05
 
 ### Added
