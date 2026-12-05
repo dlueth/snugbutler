@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## [0.5.4](https://github.com/dlueth/snugbutler/releases/tag/v0.5.4) - 2026-12-05
+
+### Changed
+
+- Improved detection of short commercial breaks in recordings. On supported
+  countdown layouts, the detector uses the on-screen border and timer to find
+  the break's start and end without reading the label.
+- Load extra metadata for cloud recordings as their cards come into view and
+  update programme progress only for visible cards on the evening overview.
+- Use consistent icons for playback and recording actions across views.
+
+### Fixed
+
+- Verify that episode files are present locally before marking a series or
+  season as fully synchronised.
+
 ## [0.5.3](https://github.com/dlueth/snugbutler/releases/tag/v0.5.3) - 2026-12-04
 
 ### Added
