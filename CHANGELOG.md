@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+## [0.5.9](https://github.com/dlueth/snugbutler/releases/tag/v0.5.9) - 2026-12-05
+
+### Added
+
+- Support MPEG Layer II audio in live streams and recordings.
+
+### Changed
+
+- Open series details immediately and load seasons and synchronization status
+  in the background. Reuse complete episode lists when checking which
+  episodes are already saved.
+
+### Fixed
+
+- Display series artwork in the web interface under its Content Security
+  Policy and identify the season selector for the browser.
+- Let HTSP try the next source for video when an HTTP viewer is still using
+  the current audio-only source.
+- Start native MPEG transport streams with ready tracks and keep playback
+  pacing stable when audio, video, and subtitle packets arrive out of order.
+
 ## [0.5.8](https://github.com/dlueth/snugbutler/releases/tag/v0.5.8) - 2026-12-05
 
 ### Fixed
