@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## [0.5.8](https://github.com/dlueth/snugbutler/releases/tag/v0.5.8) - 2026-12-05
+
+### Fixed
+
+- Recognize AC-3 audio signaled with a DVB descriptor in MPEG transport streams.
+- Wait for video parameter sets when joining an in-progress MPEG transport stream.
+
 ## [0.5.7](https://github.com/dlueth/snugbutler/releases/tag/v0.5.7) - 2026-12-05
 
 ### Changed
