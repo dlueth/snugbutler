@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.5.5](https://github.com/dlueth/snugbutler/releases/tag/v0.5.5) - 2026-12-05
+
+### Changed
+
+- Start series and season synchronization directly from the media library.
+
 ## [0.5.4](https://github.com/dlueth/snugbutler/releases/tag/v0.5.4) - 2026-12-05
 
 ### Changed
