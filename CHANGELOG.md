@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## [0.5.7](https://github.com/dlueth/snugbutler/releases/tag/v0.5.7) - 2026-12-05
+
+### Changed
+
+- Play on-demand titles directly from their source in the web interface
+  without an active playlist. Saving a title still requires a recording
+  destination.
+- Store TMDB genres with recordings and confirmed German age ratings with
+  matched film recordings. Fill missing metadata for existing recordings.
+
+### Fixed
+
+- Resume and seek using actual audio and video timestamps when DASH segment
+  lists provide inaccurate durations.
+- Refresh channel catalogues through each source's registered backend.
+
 ## [0.5.6](https://github.com/dlueth/snugbutler/releases/tag/v0.5.6) - 2026-12-05
 
 ### Added
