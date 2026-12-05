@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+## [0.5.6](https://github.com/dlueth/snugbutler/releases/tag/v0.5.6) - 2026-12-05
+
+### Added
+
+- Save on-demand playback progress in the web interface. Confirmed TMDB film
+  matches share the position across offers. Other titles keep it per offer.
+
+### Changed
+
+- Allow direct seeking across on-demand titles in the web player. Keep already
+  loaded sections available for backward seeks, and use a smaller playback
+  buffer for faster starts and seeks outside the buffer.
+- Resume on-demand streams directly at the saved position and reuse recently
+  browsed catalogue details when opening playback.
+
+### Fixed
+
+- Keep HTSP time-shift seeks at the live edge when a client requests a position
+  beyond the available buffer.
+- Reconcile episode progress after a series or season synchronization finishes.
+- Use the stop icon for recording cancellation in the programme guide and
+  overview, and keep the trash icon in the scheduled recordings list.
+
 ## [0.5.5](https://github.com/dlueth/snugbutler/releases/tag/v0.5.5) - 2026-12-05
 
 ### Changed
