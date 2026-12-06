@@ -14,6 +14,13 @@
 - Make Zattoo Start-over available one minute after a programme begins.
 - Reduce repeated work when preparing recording indexes for playback.
 
+### Fixed
+
+- Reassemble MP2 and AC-3 audio frames split across MPEG-TS PES packets.
+- Start H.264 playback at non-IDR recovery points without submitting earlier
+  pictures to the browser decoder.
+- Index recordings that start or end with incomplete MPEG-TS PES units.
+
 ## [0.5.11](https://github.com/dlueth/snugbutler/releases/tag/v0.5.11) - 2026-12-06
 
 ### Fixed
