@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.5.11](https://github.com/dlueth/snugbutler/releases/tag/v0.5.11) - 2026-12-06
+
+### Fixed
+
+- Refresh a series' synchronization status as seasons load and count verified
+  recordings of the same episode toward completion.
+- Group saved episodes and trailers under their confirmed series, even when
+  the episode title or number cannot be verified.
+- Keep live MPEG transport streams playing after recoverable continuity gaps.
+- Preserve DVB teletext in MPEG transport stream output and during source
+  changes.
+
 ## [0.5.10](https://github.com/dlueth/snugbutler/releases/tag/v0.5.10) - 2026-12-05
 
 ### Fixed
