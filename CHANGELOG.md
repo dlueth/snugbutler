@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## [0.5.13](https://github.com/dlueth/snugbutler/releases/tag/v0.5.13) - 2026-12-06
+
+### Fixed
+
+- Keep live MPEG-TS audio in sync with video across batches, preventing audio
+  from being dropped as late by external players such as VLC.
+
 ## [0.5.12](https://github.com/dlueth/snugbutler/releases/tag/v0.5.12) - 2026-12-06
 
 ### Added
