@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.5.12](https://github.com/dlueth/snugbutler/releases/tag/v0.5.12) - 2026-12-06
+
+### Added
+
+- Support MPEG-2 video in transport streams for external players such as VLC
+  and for recording. The web player explains when it cannot play the format.
+
+### Changed
+
+- Make Zattoo Start-over available one minute after a programme begins.
+- Reduce repeated work when preparing recording indexes for playback.
+
 ## [0.5.11](https://github.com/dlueth/snugbutler/releases/tag/v0.5.11) - 2026-12-06
 
 ### Fixed
