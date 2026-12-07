@@ -2,6 +2,38 @@
 
 ## Unreleased
 
+## [0.5.15](https://github.com/dlueth/snugbutler/releases/tag/v0.5.15) - 2026-12-07
+
+### Added
+
+- Choose a global, playlist-shared or personal destination when recording TV or
+  saving a cloud recording or an on-demand title. Global is the GUI default.
+- Make global recordings and timers available across playlists with separate
+  playback history for each playlist account.
+- Move completed recordings, individual timers and recording rules between
+  destinations in the GUI. Pending timers follow their rule when it moves.
+- Set global defaults for recording padding and retention, with per-playlist
+  overrides and per-recording settings where supported.
+
+### Changed
+
+- Include the global recording database in portable v4 installation exports.
+- Use one recording and storage dialog across the guide, player, recording
+  manager and media library.
+- Show the playlist selector when only one playlist is available, and allow
+  filtering recordings by a playlist’s sole user.
+- Include globally shared recordings in the default view and list only actual
+  playlists in the recordings filter.
+- Copy personal M3U and Plex URLs directly from each saved user in the playlist.
+- Show the source in the footer of media library and cloud recording cards, and
+  add a subtitle to the media library page.
+
+### Fixed
+
+- Revalidate the recording interval after correcting its date or either time.
+- Restore focus to the action that opened a recording destination dialog.
+- Refresh prefetched recording tabs after saving or moving a recording or rule.
+
 ## [0.5.14](https://github.com/dlueth/snugbutler/releases/tag/v0.5.14) - 2026-12-07
 
 ### Changed
