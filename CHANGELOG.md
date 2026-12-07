@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## [0.5.14](https://github.com/dlueth/snugbutler/releases/tag/v0.5.14) - 2026-12-07
+
+### Changed
+
+- Check additional Zattoo video profiles even when the channel catalogue lists
+  the channel as SD.
+- Share a blue TV stream across codec preferences when both select the same
+  video rendition.
+
+### Fixed
+
+- Retry TMDB series searches without a trailing bracketed qualifier when the
+  full title returns no results.
+- Keep recently announced blue TV DASH segment addresses available for retries.
+- Preserve verified video profiles when refreshing the DASH manifest during
+  Swiss Zattoo PVR passthrough.
+- Display artwork on library cards when the source image is slightly larger
+  than the previous size limit.
+
 ## [0.5.13](https://github.com/dlueth/snugbutler/releases/tag/v0.5.13) - 2026-12-06
 
 ### Fixed
