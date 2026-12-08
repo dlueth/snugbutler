@@ -144,6 +144,14 @@ executable.
 
 </details>
 
+## Component licenses and sources
+
+The matching [GitHub release](https://github.com/dlueth/snugbutler/releases)
+provides `LICENSES.txt` for the bundled components. Containers include that
+file at `/usr/share/licenses/snugbutler/LICENSES.txt`. For the GPU image, use
+the FFmpeg source archive from the corresponding release. It includes the
+FFmpeg license texts and build instructions for that image.
+
 ## Acknowledgements
 
 Thanks to easy4me for his work on [easyEPG](https://github.com/sunsettrack4/easyepg)
