@@ -146,11 +146,17 @@ executable.
 
 ## Component licenses and sources
 
+[LICENSE.txt](LICENSE.txt) specifies the MIT terms for SnugButler's own
+components shipped in official releases, including project-authored scripts.
+Access to the private source repository may be granted on request under a
+separate agreement.
+
 The matching [GitHub release](https://github.com/dlueth/snugbutler/releases)
-provides `LICENSES.txt` for the bundled components. Containers include that
-file at `/usr/share/licenses/snugbutler/LICENSES.txt`. For the GPU image, use
-the FFmpeg source archive from the corresponding release. It includes the
-FFmpeg license texts and build instructions for that image.
+provides `LICENSE.txt` and the separate `LICENSES.txt` for bundled third-party
+components. Containers include both files under `/usr/share/licenses/snugbutler/`.
+When mirroring a binary download, include both license files with it.
+For the GPU image, use the FFmpeg source archive from the corresponding release.
+It includes the FFmpeg license texts and build instructions for that image.
 
 ## Acknowledgements
 
