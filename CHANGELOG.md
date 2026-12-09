@@ -2,6 +2,31 @@
 
 ## Unreleased
 
+## [0.5.16](https://github.com/dlueth/snugbutler/releases/tag/v0.5.16) - 2026-12-09
+
+### Added
+
+- Prepare commercial detection models on first startup of the GPU container on
+  supported hardware and reuse compiled models from the storage cache.
+
+### Changed
+
+- Preview destination retention and duplicate recordings before moving recordings
+  or synchronizing cloud recordings and on-demand titles. Move complete series
+  together.
+- Show live playback for the playlist selected in the programme guide. The player
+  no longer has a separate playlist selector.
+- Include the SnugButler license and third-party notices with downloads and
+  container images. GPU releases include corresponding source files.
+
+### Fixed
+
+- Improve commercial cut timing by confirming logos across separate programme
+  sections and checking for partial logo changes at unresolved ad starts.
+- Keep live HTTP streams connected through short gaps between upstream chunks.
+- Use the documented app token endpoint for Zattoo and 1&1 sign-in and recognize
+  additional Zattoo recording profiles.
+
 ## [0.5.15](https://github.com/dlueth/snugbutler/releases/tag/v0.5.15) - 2026-12-07
 
 ### Added
