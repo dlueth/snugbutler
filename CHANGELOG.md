@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## [0.5.18](https://github.com/dlueth/snugbutler/releases/tag/v0.5.18) - 2026-12-10
+
+### Changed
+
+- Remember the playlist selected in the overview, programme guide and recordings, with a shared switcher in each page header.
+- Show library results as each source responds and load uncached recording sync previews in the background.
+- Describe log console warnings by operation and include the configured source name when available.
+
+### Fixed
+
+- Honor the playlist selected in the URL, including when the page loads before the switcher is ready.
+- Verify newly submitted Blue TV bearer tokens against the account lineups, even when the channel catalogue lists subscription rights.
+- Send series titles, grouping identities, and season and episode details for recordings to HTSP clients.
+- Update HTSP Now/Next at programme boundaries and skip updates for unchanged DVR entries.
+- Accept standard TVHeadend timer request fields and expose native episode metadata in the EPG and DVR.
+
 ## [0.5.17](https://github.com/dlueth/snugbutler/releases/tag/v0.5.17) - 2026-12-10
 
 ### Added
