@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## [0.5.17](https://github.com/dlueth/snugbutler/releases/tag/v0.5.17) - 2026-12-10
+
+### Added
+
+- Show the release version and an Info & Credits dialog in the footer.
+
+### Changed
+
+- Reduce GPU image dependencies and shrink the corresponding source archive.
+- Provide a smaller CIX SDK build for compiling commercial detection models.
+
+### Fixed
+
+- Keep recording cards visible after moving a recording and retry failed list refreshes.
+- Restore focus after closing the Info & Credits dialog in WebKit.
+
 ## [0.5.16](https://github.com/dlueth/snugbutler/releases/tag/v0.5.16) - 2026-12-09
 
 ### Added
