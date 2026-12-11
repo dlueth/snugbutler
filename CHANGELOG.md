@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## [0.5.20](https://github.com/dlueth/snugbutler/releases/tag/v0.5.20) - 2026-12-11
+
+### Changed
+
+- Use clearer English in settings, recordings, the programme guide and the player.
+
+### Fixed
+
+- Show built-in recording, source and storage notifications in English in the English interface.
+
 ## [0.5.19](https://github.com/dlueth/snugbutler/releases/tag/v0.5.19) - 2026-12-11
 
 ### Changed
