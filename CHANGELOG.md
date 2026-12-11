@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## [0.5.19](https://github.com/dlueth/snugbutler/releases/tag/v0.5.19) - 2026-12-11
+
+### Changed
+
+- Start commercial detection on demand from recording details or an episode's
+  action menu when a supported backend is available.
+- Refine the playlist switcher and show the date before the time on the overview.
+- Update the Go toolchain to 1.27.5 and refresh dependencies.
+
+### Fixed
+
+- Hide unavailable Zattoo titles from the library.
+- Skip automatic commercial detection for synced on-demand recordings.
+
 ## [0.5.18](https://github.com/dlueth/snugbutler/releases/tag/v0.5.18) - 2026-12-10
 
 ### Changed
