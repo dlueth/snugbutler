@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.5.21](https://github.com/dlueth/snugbutler/releases/tag/v0.5.21) - 2026-12-11
+
+### Changed
+
+- Compress WebSocket responses when supported by the browser and prioritize page styles during module loading.
+
 ## [0.5.20](https://github.com/dlueth/snugbutler/releases/tag/v0.5.20) - 2026-12-11
 
 ### Changed
