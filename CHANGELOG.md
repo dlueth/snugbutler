@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## [0.5.22](https://github.com/dlueth/snugbutler/releases/tag/v0.5.22) - 2026-12-11
+
+### Added
+
+- Publish on-demand movies and series from playlists that have VOD access enabled.
+
+### Changed
+
+- Log SAT>IP RTSP keepalive timeouts, rejected requests and control connection failures.
+
+### Fixed
+
+- Keep live MPEG-TS streams playing when a duplicate packet contains conflicting data.
+
 ## [0.5.21](https://github.com/dlueth/snugbutler/releases/tag/v0.5.21) - 2026-12-11
 
 ### Changed
