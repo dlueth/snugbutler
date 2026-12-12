@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## [0.5.23](https://github.com/dlueth/snugbutler/releases/tag/v0.5.23) - 2026-12-12
+
+### Changed
+
+- Show DVB scan results in collapsible frequency groups with per-frequency scan controls and a filter for channels, providers, networks, and frequencies.
+- Tighten the layout of the reception-network checkboxes in the tuner dialog.
+
+### Fixed
+
+- Allow cloud imports to reuse recording slots left by a rule move while preserving the original timer day across deletion and resync.
+
 ## [0.5.22](https://github.com/dlueth/snugbutler/releases/tag/v0.5.22) - 2026-12-11
 
 ### Added
