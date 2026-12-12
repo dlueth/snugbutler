@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## [0.5.24](https://github.com/dlueth/snugbutler/releases/tag/v0.5.24) - 2026-12-12
+
+### Added
+
+- Add a SAT>IP receiver manually by its device description URL.
+
+### Changed
+
+- Set independent tuner priorities for each DVB reception network.
+- Show provider, market and configured labels in source pickers, including DVB network names.
+- Align the tuner list and its actions with the SAT>IP receiver dialog.
+- Report stream input errors separately from HTTP cancellations and include the time since the last successful output.
+
+### Fixed
+
+- Discover SAT>IP receivers across multicast-capable IPv4 interfaces.
+- Refresh the live DASH timeline at stream startup and retain previously announced video segments during delayed Blue TV updates.
+
 ## [0.5.23](https://github.com/dlueth/snugbutler/releases/tag/v0.5.23) - 2026-12-12
 
 ### Changed
