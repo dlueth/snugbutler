@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+## [0.5.25](https://github.com/dlueth/snugbutler/releases/tag/v0.5.25) - 2026-12-12
+
+### Changed
+
+- Show the last EPG import and live counts in the Overview summary. Use EPG
+  configuration for source status, refresh and export.
+- Show configured source labels in the Recordings and Library filters.
+
+### Fixed
+
+- Refresh playlist assignment counts on the EPG source list.
+- Suppress error toasts for cancelled Guide requests and allow cancelled
+  programme blocks to reload. Keep live updates and filters on the displayed
+  day when navigation fails.
+
 ## [0.5.24](https://github.com/dlueth/snugbutler/releases/tag/v0.5.24) - 2026-12-12
 
 ### Added
