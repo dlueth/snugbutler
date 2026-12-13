@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## [0.5.28](https://github.com/dlueth/snugbutler/releases/tag/v0.5.28) - 2026-12-13
+
+### Fixed
+
+- Keep live MPEG-TS streams playing in tvHeadend by limiting individual HTTP
+  chunks to 256 KiB.
+
 ## [0.5.27](https://github.com/dlueth/snugbutler/releases/tag/v0.5.27) - 2026-12-13
 
 ### Changed
