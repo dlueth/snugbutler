@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## [0.5.27](https://github.com/dlueth/snugbutler/releases/tag/v0.5.27) - 2026-12-13
+
+### Changed
+
+- Use neutral sync icons on series and season cards in the media library, with
+  dimmed icons when syncing is unavailable.
+
+### Fixed
+
+- Reduce bursts in live HTTP MPEG-TS output by pacing queued data while
+  delivering the first playable block immediately.
+- Repeat MPEG-TS program tables on the decode clock so clients receive them
+  regularly even when video access points are far apart.
+
 ## [0.5.26](https://github.com/dlueth/snugbutler/releases/tag/v0.5.26) - 2026-12-13
 
 ### Changed
