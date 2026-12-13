@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.5.26](https://github.com/dlueth/snugbutler/releases/tag/v0.5.26) - 2026-12-13
+
+### Changed
+
+- Include input pauses, write and flush timing, queued chunks, and short data
+  bursts in HTTP live-stream termination logs.
+
+### Fixed
+
+- When Blue TV denies the channel catalogue during manual reauthentication,
+  check account access before replacing the saved session.
+
 ## [0.5.25](https://github.com/dlueth/snugbutler/releases/tag/v0.5.25) - 2026-12-12
 
 ### Changed
