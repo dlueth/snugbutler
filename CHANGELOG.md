@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## [0.5.29](https://github.com/dlueth/snugbutler/releases/tag/v0.5.29) - 2026-12-14
+
+### Changed
+
+- Show configured source names without provider and market prefixes in playlist
+  source assignments, sender rows, source filters and preferred-source pickers.
+
+### Fixed
+
+- Tune and scan correctly with Kathrein EXIP 414, 418 and 4124 and Triax TSS400
+  SAT>IP receivers, including discovery of program and network tables.
+- Improve SAT>IP UDP reception by reordering late RTP packets, keeping log output
+  from blocking reads, and accepting RTP source port changes from the EXIP 418.
+- Show tuner configuration errors next to the affected fields and include the
+  frontend, frequency, transport and RTSP method in tuning diagnostics.
+- Keep live SAT>IP playback running after truncated PES packets or conflicting
+  duplicate TS packets by discarding damaged units and continuing with intact data.
+
 ## [0.5.28](https://github.com/dlueth/snugbutler/releases/tag/v0.5.28) - 2026-12-13
 
 ### Fixed
