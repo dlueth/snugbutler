@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.5.31](https://github.com/dlueth/snugbutler/releases/tag/v0.5.31) - 2026-12-14
+
+### Added
+
+- Show the current frequency and the number of stations found during a DVB network scan.
+- Log frequencies queued from DVB network information tables, tuning parameters, and scan results at the DEBUG level in the web interface.
+
+### Fixed
+
+- Resume live web playback at the current position if the browser media buffer fills.
+- Scan every compatible frequency announced by the DVB network, including beyond the previous limit of 32 additional frequencies.
+
 ## [0.5.29](https://github.com/dlueth/snugbutler/releases/tag/v0.5.29) - 2026-12-14
 
 ### Changed
