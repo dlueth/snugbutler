@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.5.32](https://github.com/dlueth/snugbutler/releases/tag/v0.5.32) - 2026-12-15
+
+### Fixed
+
+- Keep audio and video program tables current when seeking in browser recordings.
+
 ## [0.5.31](https://github.com/dlueth/snugbutler/releases/tag/v0.5.31) - 2026-12-14
 
 ### Added
