@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## [0.6.0](https://github.com/dlueth/snugbutler/releases/tag/v0.6.0) - 2026-12-15
+
+### Added
+
+- Enable MPEG-2 playback and automatic deinterlacing of interlaced H.264 and HEVC in the web player when GStreamer is available. The GPU image includes the playback helper and detects supported hardware at runtime.
+- Add a CCcam connection option for compatible OSCam servers.
+
+### Changed
+
+- Use GStreamer for commercial detection and logo training in the GPU image.
+- Export Zstandard-compressed GPU images with individual AMD64 and ARM64 archives for local imports.
+
+### Fixed
+
+- Preserve audio across gaps on live H.264 streams, and improve live joins and seeks in long recordings.
+- Retain the display aspect ratio of interlaced SD recordings during web playback and commercial detection.
+- Recover Blue TV sessions after confirmed access rejection.
+
 ## [0.5.32](https://github.com/dlueth/snugbutler/releases/tag/v0.5.32) - 2026-12-15
 
 ### Fixed
