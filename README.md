@@ -105,6 +105,17 @@ recording directory. In **Import/Export** on the destination, select the file,
 enter its passphrase, choose **Preview import** and review it before applying.
 Use a source release that can export your installation in the current format.
 
+## GStreamer web playback
+
+From version 0.6.0, the `:gpu` image includes the GStreamer companion for
+live and on-demand web playback. It can convert MPEG-2 video and deinterlace
+supported H.264 and HEVC streams automatically. It uses hardware
+acceleration when the container can access a supported device.
+
+If you run the standalone executable and have a matching GStreamer
+companion installed, pass its path with `-gstreamer /path/to/snugbutler-gstreamer`
+or set `SNUGBUTLER_PLAYBACK_GSTREAMER`.
+
 ## Commercial detection
 
 SnugButler marks ad breaks in **16:9 recordings**, including widescreen SD.
@@ -194,8 +205,8 @@ docker exec snugbutler /opt/ad-review/snugbutler-ad-helper capabilities
 
 The standalone download contains the SnugButler executable. Set up the matching
 detector, models and helper separately, along with its Python dependencies,
-FFmpeg and Tesseract with German and English data. On Apple
-Silicon, use the Apple detector with a Core ML runtime. On Linux, use the
+GStreamer and Tesseract with German and English data. On Apple Silicon,
+use the Apple detector with a Core ML runtime. On Linux, use the
 Intel or CIX runtime and give it access to the same devices as above.
 
 Set `SNUGBUTLER_AD_HELPER` to the helper's executable path and
@@ -216,8 +227,9 @@ From version 0.5.16, the matching [GitHub release](https://github.com/dlueth/snu
 provides `LICENSE.txt` and the separate `LICENSES.txt` for bundled third-party
 components. Containers include both files under `/usr/share/licenses/snugbutler/`.
 When mirroring a binary download, include both license files with it.
-The matching GPU source archive includes the FFmpeg license texts, FFmpeg build
-instructions and corresponding sources for other components of the GPU image.
+For version 0.6.0 and later, the matching GPU source archive includes the
+GStreamer build instructions, patches, license texts and corresponding sources
+for the GPU image.
 
 ## Acknowledgements
 
