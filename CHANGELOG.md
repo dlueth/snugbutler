@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.6.1](https://github.com/dlueth/snugbutler/releases/tag/v0.6.1) - 2026-12-16
+
+### Fixed
+
+- Keep CCcam playback of Nagra-encrypted channels running across control-word changes.
+
 ## [0.6.0](https://github.com/dlueth/snugbutler/releases/tag/v0.6.0) - 2026-12-15
 
 ### Added
