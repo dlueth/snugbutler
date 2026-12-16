@@ -4,9 +4,14 @@
 
 ## [0.6.1](https://github.com/dlueth/snugbutler/releases/tag/v0.6.1) - 2026-12-16
 
+### Changed
+
+- Remove the additional sync destination button from series and season cards.
+
 ### Fixed
 
 - Keep CCcam playback of Nagra-encrypted channels running across control-word changes.
+- Show the sync status for cached series as soon as their cards appear. Check for new episodes in the background.
 
 ## [0.6.0](https://github.com/dlueth/snugbutler/releases/tag/v0.6.0) - 2026-12-15
 
