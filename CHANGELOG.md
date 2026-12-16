@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+## [0.6.2](https://github.com/dlueth/snugbutler/releases/tag/v0.6.2) - 2026-12-16
+
+### Added
+
+- Manage reusable playback profiles under Configuration and assign them to playlist users.
+- Select available GStreamer hardware for playback on Linux and macOS, with a CPU fallback where supported.
+
+### Changed
+
+- Prefer directly playable sources and variants in Automatic mode. Preserve explicit source selection and apply profiles only where the playback interface supports conversion.
+- Preserve original recording quality and keep stable byte positions for recording downloads and file access.
+
+### Fixed
+
+- Try compatible M3U addresses and HLS or DASH variants when an offered stream cannot satisfy the playback profile.
+- Improve timing and playback continuity for interlaced streams, and share matching HTTP conversions across viewers.
+
 ## [0.6.1](https://github.com/dlueth/snugbutler/releases/tag/v0.6.1) - 2026-12-16
 
 ### Changed

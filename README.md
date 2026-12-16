@@ -112,9 +112,59 @@ live and on-demand web playback. It can convert MPEG-2 video and deinterlace
 supported H.264 and HEVC streams automatically. It uses hardware
 acceleration when the container can access a supported device.
 
-If you run the standalone executable and have a matching GStreamer
-companion installed, pass its path with `-gstreamer /path/to/snugbutler-gstreamer`
-or set `SNUGBUTLER_PLAYBACK_GSTREAMER`.
+### Set up GStreamer for a standalone download
+
+The standalone SnugButler download needs a separate `snugbutler-gstreamer`
+helper and a GStreamer runtime on the same host. Keep your existing SnugButler
+executable and add `-gstreamer /absolute/path/to/snugbutler-gstreamer` to its
+launch command, or set `SNUGBUTLER_PLAYBACK_GSTREAMER` to that path. If your
+helper comes with a `gstreamer-1.0/` plugin directory, keep it beside the helper.
+
+On Ubuntu 26.04 LTS, install the runtime packages from Ubuntu's repositories.
+The Ugly plugin set supplies the software MPEG-2 video decoder.
+
+```sh
+sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-base \
+  gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly
+```
+
+On macOS, install the complete `gstreamer-1.0-<version>-universal.pkg` runtime
+from [GStreamer Downloads](https://gstreamer.freedesktop.org/download/#macos).
+Use the native SnugButler executable and helper for your Mac's architecture.
+
+To build the helper, extract the GPU source archive from the
+[same release](https://github.com/dlueth/snugbutler/releases) as your SnugButler
+executable. On Ubuntu 26.04, install the build dependencies.
+
+```sh
+sudo apt install build-essential pkg-config libgstreamer-plugins-base1.0-dev \
+  libgstreamer-plugins-extra1.0-dev opencl-c-headers
+```
+
+On macOS, install the Xcode Command Line Tools and the matching
+`gstreamer-1.0-devel-<version>-universal.pkg` development installer. Use the SDK
+tools in your build shell.
+
+```sh
+export GST_ROOT=/Library/Frameworks/GStreamer.framework/Versions/1.0
+export PATH="$GST_ROOT/bin:$PATH"
+export PKG_CONFIG_PATH="$GST_ROOT/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}"
+```
+
+From the extracted archive, build the executable and use its absolute path
+with `-gstreamer`.
+
+```sh
+cc -std=c11 -O2 $(pkg-config --cflags gstreamer-video-1.0) \
+  playback-gstreamer.c -o snugbutler-gstreamer \
+  $(pkg-config --libs gstreamer-video-1.0) -lgstcodecparsers-1.0 -lm
+```
+
+For AC-3 and E-AC-3 conversion, also build the Dolby plugin using the archive's
+`BUILD.md` and the `gstreamer-build` recipe. Its Go build requires the Go version
+listed in the archived module. On macOS, use `-dynamiclib` instead of `-shared`
+and name the plugin `libgstsnugdolby.dylib`. Put the plugin in the
+`gstreamer-1.0/` directory next to the helper.
 
 ## Commercial detection
 
