@@ -50,6 +50,12 @@ Open [http://localhost:49494](http://localhost:49494). From another device on yo
 2. Under **Configuration → EPG**, add and enable a programme guide source. If you have more than one, order them by preference. Confirm the channel matches under **Assignments**.
 3. Under **Configuration → Playlists**, create a playlist, add channels and enable at least one playlist user. Enable the interfaces you want to use in the playlist settings.
 
+For a client with specific playback limits, create a profile under
+**Configuration → Profiles** and assign it to the playlist user under
+**Configuration → Playlists → Users**. The default **Passthrough** profile
+keeps the original stream. Profile changes apply the next time playback starts
+and existing playlist links stay valid.
+
 Keep the service on a trusted network. To protect the web interface from first
 startup, set both `SNUGBUTLER_USER` and `SNUGBUTLER_PASSWORD` in the process
 or container environment. In Docker, pass `-e SNUGBUTLER_USER -e SNUGBUTLER_PASSWORD`
@@ -114,9 +120,9 @@ acceleration when the container can access a supported device.
 
 ### Set up GStreamer for a standalone download
 
-The standalone SnugButler download needs a separate `snugbutler-gstreamer`
-helper and a GStreamer runtime on the same host. Keep your existing SnugButler
-executable and add `-gstreamer /absolute/path/to/snugbutler-gstreamer` to its
+Standalone SnugButler plays compatible streams directly. For conversion,
+install the optional `snugbutler-gstreamer` helper and a GStreamer runtime on
+the same host. Add `-gstreamer /absolute/path/to/snugbutler-gstreamer` to its
 launch command, or set `SNUGBUTLER_PLAYBACK_GSTREAMER` to that path. If your
 helper comes with a `gstreamer-1.0/` plugin directory, keep it beside the helper.
 
