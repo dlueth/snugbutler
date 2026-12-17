@@ -62,6 +62,9 @@ priority. The profile also lets you exclude audio description. If you used the
 previous installation-wide track preferences under **Settings**, recreate them
 in a profile and assign it to the relevant playlist users.
 
+Open **Usage** to see active playback and recordings, including which source
+and playback profile each stream uses.
+
 Keep the service on a trusted network. To protect the web interface from first
 startup, set both `SNUGBUTLER_USER` and `SNUGBUTLER_PASSWORD` in the process
 or container environment. In Docker, pass `-e SNUGBUTLER_USER -e SNUGBUTLER_PASSWORD`

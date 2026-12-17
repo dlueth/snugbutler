@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## [0.6.4](https://github.com/dlueth/snugbutler/releases/tag/v0.6.4) - 2026-12-17
+
+### Added
+
+- Select and copy entries with their details from the web log console.
+- Inspect live streams, running recordings, and web playback of recordings, replay and on-demand titles under Usage.
+
+### Changed
+
+- **Breaking change:** Installation-wide video and audio track preferences have moved to playback profiles. Existing global preferences no longer apply. To keep your restrictions or priorities, recreate them under Configuration → Profiles and assign the profile to the relevant playlist users. SDR is always accepted in editable profiles. Select HDR10 / HDR10+ and HLG to additionally allow those formats.
+- Configure picture and audio independently in a profile. Reorder quality, language and audio format tags to set their priority.
+
+### Fixed
+
+- Save recording defaults with the other installation settings.
+- Keep compatible audio tracks when GStreamer scales or converts the picture.
+- Continue HLS and DASH playback when an optional audio offer is temporarily unavailable and a compatible track remains.
+- Keep AAC-LATM audio in sync when seeking in the web player.
+
 ## [0.6.3](https://github.com/dlueth/snugbutler/releases/tag/v0.6.3) - 2026-12-17
 
 ### Changed
