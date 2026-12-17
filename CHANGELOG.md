@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## [0.6.3](https://github.com/dlueth/snugbutler/releases/tag/v0.6.3) - 2026-12-17
+
+### Changed
+
+- Prefer directly playable live sources in Automatic mode and choose the best compatible quality among them.
+- Update the shared channel and web interface dependencies.
+- Reduce the ARM64 GPU image size and the GPU source archive size for reviewed LLVM builds.
+
+### Fixed
+
+- Recover live web playback when the browser rejects a video codec during startup or an audio track appears after playback starts.
+- Select compatible audio from sources with multiple audio tracks and try suitable source variants if the initial option fails.
+
 ## [0.6.2](https://github.com/dlueth/snugbutler/releases/tag/v0.6.2) - 2026-12-16
 
 ### Added
