@@ -56,6 +56,12 @@ For a client with specific playback limits, create a profile under
 keeps the original stream. Profile changes apply the next time playback starts
 and existing playlist links stay valid.
 
+In the updated profile editor, choose **Passthrough** or **Custom** separately
+for picture and audio. Drag quality, language and audio format tags to set their
+priority. The profile also lets you exclude audio description. If you used the
+previous installation-wide track preferences under **Settings**, recreate them
+in a profile and assign it to the relevant playlist users.
+
 Keep the service on a trusted network. To protect the web interface from first
 startup, set both `SNUGBUTLER_USER` and `SNUGBUTLER_PASSWORD` in the process
 or container environment. In Docker, pass `-e SNUGBUTLER_USER -e SNUGBUTLER_PASSWORD`
