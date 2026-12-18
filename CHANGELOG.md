@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.6.6](https://github.com/dlueth/snugbutler/releases/tag/v0.6.6) - 2026-12-18
+
+### Changed
+
+- Reduce memory use for cached programme data and speed up guide lookups, EPG source merging and replay checks.
+
 ## [0.6.5](https://github.com/dlueth/snugbutler/releases/tag/v0.6.5) - 2026-12-18
 
 ### Added
