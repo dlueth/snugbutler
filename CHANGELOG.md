@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## [0.6.7](https://github.com/dlueth/snugbutler/releases/tag/v0.6.7) - 2026-12-18
+
+### Added
+
+- Play a running live-TV recording from the beginning with Replay or jump to its latest playable point with Live.
+
+### Changed
+
+- Start independent live captures from the player, with or without programme guide data. Each explicit live or replay start creates its own recording.
+- Aborting a running recording keeps the recorded part and marks it as incomplete.
+
 ## [0.6.6](https://github.com/dlueth/snugbutler/releases/tag/v0.6.6) - 2026-12-18
 
 ### Changed
