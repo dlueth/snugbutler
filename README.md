@@ -46,7 +46,7 @@ docker run -d --name snugbutler --restart unless-stopped --pull always \
 
 Open [http://localhost:49494](http://localhost:49494). From another device on your network, use the server's LAN address and port `49494`.
 
-1. Under **Configuration → IPTV**, add your TV source and enter its credentials if required. Supported sources include Zattoo (including 1&1 TV, WWZ Blizz TV, SAK TV, senseLAN NexTV and wambo TV), Teleboy, waipu.tv, blue TV, M3U and Xtream. Channel availability depends on your source and subscription.
+1. Under **Configuration → IPTV**, add your TV source and enter its credentials if required. Supported sources include Zattoo (including 1&1 TV, WWZ Blizz TV, SAK TV, senseLAN NexTV and wambo TV), Teleboy, waipu.tv, blue TV, M3U and Xtream. For a network tuner, follow [DVB and SAT>IP](#dvb-and-satip). Channel availability depends on your source and subscription.
 2. Under **Configuration → EPG**, add and enable a programme guide source. If you have more than one, order them by preference. Confirm the channel matches under **Assignments**.
 3. Under **Configuration → Playlists**, create a playlist, add channels and enable at least one playlist user. Enable the interfaces you want to use in the playlist settings.
 
@@ -71,6 +71,16 @@ or container environment. In Docker, pass `-e SNUGBUTLER_USER -e SNUGBUTLER_PASS
 before the image name to forward those variables from your shell. Web credentials
 saved under **Settings** take precedence. Playlist users manage media access
 separately, and XMLTV guides are public on the HTTP port.
+
+### DVB and SAT>IP
+
+SnugButler plays free-to-air channels and channels delivered as a clear stream by a SAT>IP receiver or server.
+
+1. Under **Configuration → DVB → Networks**, add a reception network for your delivery system.
+2. Under **Inputs**, discover your SAT>IP receiver or add its device description URL. Assign a compatible tuner to the network.
+3. Add a start frequency under **Scan**, or choose **Use template** in the satellite network settings. Start a scan. The network appears as a TV source under **Configuration → IPTV** and its channels can be added to a playlist.
+
+Enable **Discover frequencies from network information tables (NIT)** in the scan settings to follow additional frequencies advertised by the broadcaster.
 
 ### Connect a TV player or media server
 
@@ -298,6 +308,6 @@ for the GPU image.
 
 ## Acknowledgements
 
-Thanks to easy4me for his work on [easyEPG](https://github.com/sunsettrack4/easyepg)
-and [Telerising](https://github.com/sunsettrack4/telerising-api), and for his
-ongoing help with SnugButler.
+Thanks, easy4me, for helping build the first version of DVB and SAT>IP in SnugButler, for testing so many parts of the app, and for all your feedback and ideas for new features. Thanks also for your work on [easyEPG](https://github.com/sunsettrack4/easyepg) and [Telerising](https://github.com/sunsettrack4/telerising-api).
+
+Thanks, balou, for putting DVB through its paces and telling us what worked and where things got stuck.

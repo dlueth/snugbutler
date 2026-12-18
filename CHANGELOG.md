@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## [0.6.5](https://github.com/dlueth/snugbutler/releases/tag/v0.6.5) - 2026-12-18
+
+### Added
+
+- Configure SAT>IP tuners, scan DVB networks, and watch free-to-air channels or channels delivered as a clear stream by the SAT>IP server.
+
+### Changed
+
+- Keep blue TV stream slots available for entitled UHD channels when another source can deliver equivalent live TV in FHD or lower.
+
 ## [0.6.4](https://github.com/dlueth/snugbutler/releases/tag/v0.6.4) - 2026-12-17
 
 ### Added
