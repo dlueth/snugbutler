@@ -308,6 +308,6 @@ for the GPU image.
 
 ## Acknowledgements
 
-Thanks, easy4me, for helping build the first version of DVB and SAT>IP in SnugButler, for testing so many parts of the app, and for all your feedback and ideas for new features. Thanks also for your work on [easyEPG](https://github.com/sunsettrack4/easyepg) and [Telerising](https://github.com/sunsettrack4/telerising-api).
+Thanks, easy4me, for co-developing SnugButler’s initial DVB and SAT>IP support. Your experience from [Telerising API](https://github.com/sunsettrack4/telerising-api) and [easyEPG](https://github.com/sunsettrack4/easyepg) and the findings you shared helped shape SnugButler’s provider integrations. Thanks also for testing the app so thoroughly and sharing your feedback.
 
-Thanks, balou, for putting DVB through its paces and telling us what worked and where things got stuck.
+Thanks, balou, for thoroughly testing DVB support and reporting what worked and where you ran into problems.
