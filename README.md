@@ -63,7 +63,9 @@ previous installation-wide track preferences under **Settings**, recreate them
 in a profile and assign it to the relevant playlist users.
 
 Open **Usage** to see active playback and recordings, including which source
-and playback profile each stream uses.
+and playback profile each stream uses. Select a measurement point to inspect
+video and audio tracks, throughput and interruptions. Measurements are kept
+for 24 hours. Sessions and interruptions are kept for seven days.
 
 Keep the service on a trusted network. To protect the web interface from first
 startup, set both `SNUGBUTLER_USER` and `SNUGBUTLER_PASSWORD` in the process
@@ -113,6 +115,11 @@ playlist user's personal area.
 Browse and play Zattoo cloud recordings under **Recordings → Sources**, or
 synchronize them to keep a local copy. When a source provides on-demand titles,
 you can browse them in the **Library** and save available titles locally.
+
+In supported browsers, choose **Picture-in-Picture** in the web player to keep
+watching while you browse SnugButler in the same tab. Closing the floating
+window restores the player on the current page. Use HTTPS when accessing
+SnugButler over your network.
 
 ## Back up or move an installation
 

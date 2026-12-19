@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## [0.6.8](https://github.com/dlueth/snugbutler/releases/tag/v0.6.8) - 2026-12-19
+
+### Added
+
+- Open the web player in a floating Picture-in-Picture window and keep watching while navigating within the same tab.
+- Inspect video and audio tracks, throughput, and stream interruptions at four points under Usage. Measurements are kept for 24 hours, and session summaries and interruptions for seven days.
+
+### Changed
+
+- Align playback controls across live TV, recordings, and on-demand media.
+- Reuse the Timeshift read buffer during delayed HTSP playback and release it when the viewer reaches live playback.
+
+### Fixed
+
+- Keep internal navigation and the log console working over HTTPS behind a local reverse proxy.
+
 ## [0.6.7](https://github.com/dlueth/snugbutler/releases/tag/v0.6.7) - 2026-12-18
 
 ### Added
