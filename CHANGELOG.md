@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.6.10](https://github.com/dlueth/snugbutler/releases/tag/v0.6.10) - 2026-12-19
+
+### Changed
+
+- Show specific sign-in form failure reasons in the web log console.
+
 ## [0.6.9](https://github.com/dlueth/snugbutler/releases/tag/v0.6.9) - 2026-12-19
 
 ### Added
