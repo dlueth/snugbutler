@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## [0.6.9](https://github.com/dlueth/snugbutler/releases/tag/v0.6.9) - 2026-12-19
+
+### Added
+
+- See the IPTV account status and the time of its last check separately from the catalogue status.
+
+### Fixed
+
+- Keep Picture-in-Picture open when navigating to recordings over HTTPS through a local reverse proxy.
+- Reconnect blue TV accounts with saved credentials when the account check confirms a rejected session during playback or the regular favourites refresh.
+
 ## [0.6.8](https://github.com/dlueth/snugbutler/releases/tag/v0.6.8) - 2026-12-19
 
 ### Added
