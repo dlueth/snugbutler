@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## [0.6.14](https://github.com/dlueth/snugbutler/releases/tag/v0.6.14) - 2026-12-20
+
+### Changed
+
+- Update the binaries and container images for this release.
+
 ## [0.6.13](https://github.com/dlueth/snugbutler/releases/tag/v0.6.13) - 2026-12-19
 
 ### Changed
