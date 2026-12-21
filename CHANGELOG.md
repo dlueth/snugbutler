@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## [0.6.16](https://github.com/dlueth/snugbutler/releases/tag/v0.6.16) - 2026-12-21
+
+### Added
+
+- Index additional on-demand titles from Zattoo and waipu.tv in the background. The library can browse and search cached titles without contacting the provider.
+
+### Fixed
+
+- Keep empty library searches pending while the initial catalogue scan is running.
+- Reuse the local catalogue when checking whether a series episode is already recorded.
+
 ## [0.6.15](https://github.com/dlueth/snugbutler/releases/tag/v0.6.15) - 2026-12-21
 
 ### Added
