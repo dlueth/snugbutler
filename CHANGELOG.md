@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## [0.6.15](https://github.com/dlueth/snugbutler/releases/tag/v0.6.15) - 2026-12-21
+
+### Added
+
+- Automatically check eligible completed MPEG-TS recordings on Unix and repair supported timing defects in the background without re-encoding.
+- Publish movies and series from assigned playlist VOD sources through Xtream. Offer HLS for compatible VOD streams and local recordings.
+- Show source selections and fallbacks in stream diagnostics.
+
+### Changed
+
+- **Breaking change:** Playlist VOD links at `/api/vod/<playlist-id>/stream/<source-id>/<title-id>` now return HTTP 404. Refresh the VOD catalogue after upgrading and replace saved links with the returned `streamUrl` for MPEG-TS or `hlsUrl` for HLS when available. Follow these URLs as returned to preserve the encoding of opaque IDs.
+- Update the Go toolchain and WebSocket dependency.
+
+### Fixed
+
+- Keep audio and video in decode order across segment boundaries and improve program-clock timing in generated MPEG-TS streams and recordings.
+- Keep other DVR operations responsive while Auto-Rec checks the library for completed episodes.
+- Use a consistent recording window for browser and Jellyfin playback, and stop TVH recording downloads when the request is canceled.
+
 ## [0.6.14](https://github.com/dlueth/snugbutler/releases/tag/v0.6.14) - 2026-12-20
 
 ### Changed
