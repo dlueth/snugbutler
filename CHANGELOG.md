@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.6.17](https://github.com/dlueth/snugbutler/releases/tag/v0.6.17) - 2026-12-22
+
+### Changed
+
+- Show the video codec, resolution and frame rate on delivery cards in Usage
+  when available. Passthrough connects content directly to delivery.
+
+### Fixed
+
+- Preserve waipu.tv channel logos by retaining their required resolution parameter.
+- Keep M3U entries with the same TVG ID and different names separately selectable.
+
 ## [0.6.16](https://github.com/dlueth/snugbutler/releases/tag/v0.6.16) - 2026-12-21
 
 ### Added
