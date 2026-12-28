@@ -1,0 +1,59 @@
+name: Attach verified GPU source archive
+on:
+  push:
+    branches:
+      - codex/v0.6.32-source-transfer
+permissions:
+  contents: write
+jobs:
+  transfer:
+    if: github.repository == 'dlueth/snugbutler'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Attach checked GPU source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          release_api="repos/dlueth/snugbutler/releases/500611996"
+          archive='snugbutler-gstreamer-gpu-sources.tar'
+          checksum='881a6206a84d1efc9362323d97983352d5f359b4d3cfffae700df634df74d1ae'
+          size=816988160
+          check_draft() {
+            gh api "$release_api" | jq -e --arg tag 'v0.6.32' --arg target 'ef454412ceb045b71da89f6a4330ede3ae109d36' '
+              .draft == true and .prerelease == false and .tag_name == $tag and .target_commitish == $target
+            ' >/dev/null
+          }
+          matches_archive() {
+            jq -e --arg archive "$archive" --arg checksum "sha256:$checksum" --argjson size "$size" '
+              .name == $archive and .state == "uploaded" and .digest == $checksum and .size == $size
+            ' >/dev/null
+          }
+          existing_archive() {
+            gh api --paginate --slurp "$release_api/assets?per_page=100" |
+              jq -e --arg archive "$archive" 'add | .[] | select(.name == $archive)' | matches_archive
+          }
+          check_draft
+          if existing_archive; then
+            echo 'Matching source archive is already attached.'
+            exit 0
+          fi
+          cd "$RUNNER_TEMP"
+          curl --fail --show-error --silent --location --retry 3 --output "$archive" 'https://github.com/dlueth/snugbutler/releases/download/v0.6.31/snugbutler-gstreamer-gpu-sources.tar'
+          printf '%s  %s\n' "$checksum" "$archive" | sha256sum --strict -c
+          test "$(stat -c %s "$archive")" = "$size"
+          check_draft
+          upload_url="https://uploads.github.com/$release_api/assets?name=$archive"
+          if curl --fail --show-error --silent --request POST \
+              --header "Authorization: Bearer $GH_TOKEN" \
+              --header 'Accept: application/vnd.github+json' \
+              --header 'X-GitHub-Api-Version: 2022-11-28' \
+              --header 'Content-Type: application/octet-stream' \
+              --upload-file "$archive" "$upload_url" --output uploaded-source.json; then
+            matches_archive < uploaded-source.json
+          else
+            existing_archive
+          fi
+          echo 'The source archive is attached and its SHA-256 is verified.'
